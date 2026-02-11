@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agência Futura — Criatividade & Resultado</title>
+    <meta
+      name="description"
+      content="Agência Futura: soluções em design, desenvolvimento web e branding para fortalecer sua presença digital."
+    />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo" aria-label="Logo da Agência Futura">
+        <!-- Logotipo fictício -->
+        <h1 class="title">Agência Futura</h1>
+      </div>
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--active"><a class="nav__link nav__link--active" href="#home">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="#sobre">Sobre Nós</a></li>
+          <li class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="section" id="home">
+        <header>
+          <h2 class="sub-title">Bem-vindo à Agência Futura</h2>
+          <p class="paragraph">
+            Transformamos ideias em experiências únicas. Criatividade aliada a
+            estratégias que geram resultados mensuráveis.
+          </p>
+        </header>
+      </section>
+
+      <section class="section" id="sobre">
+        <h2 class="sub-title">Sobre Nós</h2>
+        <p class="paragraph">
+          A Agência Futura é uma equipe multidisciplinar apaixonada por
+          comunicação e tecnologia. Trabalhamos com ética, inovação e foco no
+          cliente para entregar soluções com propósito.
+        </p>
+        <ul class="list">
+          <li>Missão: Criar valor por meio do design e da tecnologia.</li>
+          <li>Visão: Ser referência em soluções digitais e branding.</li>
+          <li>Valores: Criatividade, transparência e resultado.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="servicos">
+        <h2 class="sub-title">Serviços</h2>
+        <ul class="list">
+          <li class="list__item">Design Gráfico: Identidade visual e material de comunicação.</li>
+          <li class="list__item">Desenvolvimento Web: Sites responsivos e aplicações web.</li>
+          <li class="list__item">Branding: Estratégia de marca e posicionamento.</li>
+          <li class="list__item">Marketing Digital: Campanhas, SEO e redes sociais.</li>
+          <li class="list__item">UX/UI: Pesquisa, prototipação e testes de usabilidade.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="depoimentos">
+        <h2 class="sub-title">Depoimentos</h2>
+        <article class="article">
+          <blockquote>
+            "A Agência Futura renovou nossa marca e entregou um site que
+            aumentou nosso tráfego em pouco tempo. Profissionais competentes e
+            atenciosos."
+          </blockquote>
+          <p class="paragraph">— Maria Oliveira, CEO da Startup Alpha</p>
+        </article>
+
+        <article class="article">
+          <blockquote class="blockquote>
+            "Excelente parceria. Projeto entregue dentro do prazo e com ótima
+            qualidade. Recomendo!"
+          </blockquote>
+          <p class="paragraph">— Carlos Silva, Diretor na Empresa Beta</p>
+        </article>
+      </section>
+
+      <section class="section" id="contato">
+        <h2 class="sub-title">Contato</h2>
+        <address class="address">
+          <p class="paragraph">Endereço: Rua Exemplo, 123 — Centro, Cidade — País</p>
+          <p class="paragraph">Telefone: +55 (11) 1234-5678</p>
+          <p class="paragraph">
+            Email:
+            <a href="mailto:contato@agenciafutura.com" class="address__email">contato@agenciafutura.com</a>
+          </p>
+        </address>
+
+        <form class="form" action="#" method="post" aria-label="Formulário de contato">
+          <div>
+            <label class="form__label" for="nome">Nome</label>
+            <input class="form__input" type="text" id="nome" name="nome" required />
+          </div>
+
+          <div>
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" required />
+          </div>
+
+          <div>
+            <label class="form__label" for="assunto">Assunto</label>
+            <input class="form__input" type="text" id="assunto" name="assunto" />
+          </div>
+
+          <div>
+            <label class="form__label" for="mensagem">Mensagem</label>
+            <textarea class="form__input"
+              id="mensagem"
+              name="mensagem"
+              rows="6"
+              required
+            ></textarea>
+          </div>
+
+          <div>
+            <button class="btn btn--primary" type="submit">Enviar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Agência Futura. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
